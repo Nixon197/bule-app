@@ -15,6 +15,12 @@ from the end of mixing to baking.
 Requires Android 8.0 or newer. There are no automatic updates: download the new version here and install it over the old one.
 Your presets are kept.
 
+## Try it and tell me what you think
+
+Bule is brand new, so please play with it, make some dough and see how it goes. If something looks off, doesn't work or just
+confuses you, [open an issue](../../issues/new). It helps to mention your phone, your Android version and what you were doing, and a
+screenshot is always welcome. Ideas are welcome too. Thanks, and happy baking! 🍕
+
 ## Privacy
 
 Bule doesn't collect any data and has no internet permission. Your settings and presets are stored on your phone. If you use Android
