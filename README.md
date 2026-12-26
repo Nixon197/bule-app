@@ -27,6 +27,14 @@ Bule is brand new, so please play with it, make some dough and see how it goes. 
 confuses you, [open an issue](../../issues/new). It helps to mention your phone, your Android version and what you were doing, and a
 screenshot is always welcome. Ideas are welcome too. Thanks, and happy baking! 🍕
 
+## Security scan
+
+Version 1.1.0 was checked on VirusTotal on December 26, 2026: 0 of 68 antivirus engines flagged it.
+[See the full report](https://www.virustotal.com/gui/file/94bf5a8179231c0cbf41d3f12094525d73a22b1934c51da5f919df40c1b9b418).
+
+To check that your download is the same file, compare its SHA-256:
+`94bf5a8179231c0cbf41d3f12094525d73a22b1934c51da5f919df40c1b9b418`
+
 ## Privacy
 
 Bule doesn't collect any data and has no internet permission. Your settings and presets are stored on your phone. If you use Android
