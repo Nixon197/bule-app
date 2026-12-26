@@ -7,6 +7,12 @@ from the end of mixing to baking.
 - Presets, copy and share, light and dark theme
 - Works offline. No ads, no accounts, no tracking, no permissions
 
+<p>
+  <img src="screenshots/dough-balls.png" width="240" alt="Main screen: 6 dough balls of 260 g with the Caputo recipe and the grams of flour, water, salt and yeast">
+  <img src="screenshots/ingredients.png" width="240" alt="Ingredients table with total grams, grams per ball and percentages">
+  <img src="screenshots/schedule.png" width="240" alt="Schedule from the end of mixing to baking, step by step">
+</p>
+
 ## Install
 
 1. On your phone, open the [latest release](../../releases/latest) and download the `.apk` file.
